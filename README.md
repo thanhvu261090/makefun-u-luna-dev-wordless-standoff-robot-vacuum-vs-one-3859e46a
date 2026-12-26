@@ -29,6 +29,16 @@ noon light shaft, long raking shadows, and a cinematic vignette. Output
 is deterministic: identical bytes on every run (verified by repeated
 runs with matching MD5).
 
+## Reading the scene
+
+Everything is posture, no captions: the vacuum leans into the duel with
+its lidar turret worn like a cowboy hat and its side brush raised like a
+gunslinger's hovering hand; the sock answers by simply refusing to lie
+down, striped cuff up and red toe planted on the rug. The dust
+tumbleweed drifting through the gap, the raking noon shadows, and the
+warm light shaft sell the western standoff, while the sofa and rug keep
+it firmly in an ordinary living room — which is exactly why it is funny.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).

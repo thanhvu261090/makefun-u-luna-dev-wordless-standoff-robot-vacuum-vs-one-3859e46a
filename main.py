@@ -3,6 +3,14 @@
 
 Draws a single 1024x1024 wordless cartoon PNG using only the Python
 standard library (hand-rolled PNG encoder, no Pillow).
+
+The joke is told entirely by posture: the vacuum's lidar turret doubles
+as a cowboy hat and its side brush hovers like a gunslinger's hand,
+while the sock stands upright and defiant on the rug. A dust tumbleweed
+crosses the gap between them, long noon shadows rake the floor, and
+there is no text, letter, or caption anywhere in the frame. The scene
+is rendered at 2x supersampling and box-downsampled, so edges stay
+clean and the output bytes are identical on every run.
 """
 import math
 import os
